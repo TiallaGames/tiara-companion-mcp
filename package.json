@@ -1,0 +1,29 @@
+{
+  "name": "tiara-companion-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency anime desktop companion MCP server & Claude Code / OpenClaw hook bridge. Watch your AI coding agent think, code, celebrate builds, and alert you in real time — with native LATIA 3D & LLATIA bridge support.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tiara-companion-mcp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "openclaw",
+    "cursor",
+    "desktop-pet",
+    "anime-companion",
+    "latia",
+    "llatia"
+  ],
+  "homepage": "https://tialla.org/games/latia",
+  "engines": {
+    "node": ">=20"
+  }
+}
